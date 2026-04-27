@@ -18,4 +18,4 @@ DB_NAME = os.environ.get("DB_NAME", "Cluster0")
 
 # If You Want Error Message In Your Personal Message Then Turn It True
 ERROR_MESSAGE = bool(os.environ.get('ERROR_MESSAGE', True))
-BOT_USERNAME = ""
+BOT_USERNAME = os.environ.get("BOT_USERNAME", "")
